@@ -1,0 +1,91 @@
+// Assignment Card Component
+.assignment-card {
+  @include button-reset;
+  background-color: $color-text-light;
+  border: 1px solid $color-border-gray;
+  border-radius: $border-radius-lg;
+  overflow: hidden;
+  transition: all $transition-base;
+  @include elevation(1);
+  display: flex;
+  flex-direction: column;
+
+  &:hover {
+    @include elevation(3);
+    transform: translateY(-4px);
+    border-color: $color-primary-red;
+  }
+
+  &:focus {
+    @include focus-ring;
+  }
+
+  &__content {
+    padding: $space-lg;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+
+    @include media-sm {
+      padding: $space-xl;
+    }
+  }
+
+  &__title {
+    font-size: $font-size-lg;
+    margin-bottom: $space-md;
+    text-align: left;
+    color: $color-text-dark;
+
+    @include media-sm {
+      font-size: $font-size-xl;
+    }
+  }
+
+  &__description {
+    font-size: $font-size-sm;
+    color: $color-secondary-gray;
+    flex: 1;
+    text-align: left;
+    @include line-clamp(2);
+    margin-bottom: $space-lg;
+
+    @include media-sm {
+      font-size: $font-size-base;
+    }
+  }
+
+  &__footer {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  &__difficulty {
+    padding: $space-sm $space-md;
+    border-radius: $border-radius-sm;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-semibold;
+    white-space: nowrap;
+
+    @include media-sm {
+      font-size: $font-size-sm;
+    }
+  }
+}
+
+// Difficulty badge styles
+.difficulty--easy {
+  background-color: rgba($color-difficulty-easy, 0.1);
+  color: $color-difficulty-easy;
+}
+
+.difficulty--medium {
+  background-color: rgba($color-difficulty-medium, 0.1);
+  color: $color-difficulty-medium;
+}
+
+.difficulty--hard {
+  background-color: rgba($color-difficulty-hard, 0.1);
+  color: $color-difficulty-hard;
+}

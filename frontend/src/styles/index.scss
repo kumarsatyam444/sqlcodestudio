@@ -1,0 +1,24 @@
+// Import variables first (no output)
+@import 'variables';
+
+// Import mixins (no output)
+@import 'mixins';
+
+// Base styles
+@import 'base';
+
+// Component styles
+@import 'buttons';
+@import 'components';
+
+// Page styles
+@import 'assignment-list';
+@import 'assignment-card';
+@import 'assignment-attempt';
+
+// App root
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}

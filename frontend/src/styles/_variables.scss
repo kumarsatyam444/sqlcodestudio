@@ -1,0 +1,75 @@
+// Colors
+$color-primary-red: #dc2626;
+$color-primary-dark: #1f2933;
+$color-secondary-gray: #6b7280;
+$color-light-gray: #f3f4f6;
+$color-border-gray: #e5e7eb;
+$color-text-dark: #111827;
+$color-text-light: #ffffff;
+
+// Difficulty colors
+$color-difficulty-easy: #10b981;
+$color-difficulty-medium: #f59e0b;
+$color-difficulty-hard: #ef4444;
+
+// Semantic colors
+$color-success: #10b981;
+$color-error: #ef4444;
+$color-warning: #f59e0b;
+$color-info: #3b82f6;
+
+// Spacing
+$space-xs: 4px;
+$space-sm: 8px;
+$space-md: 16px;
+$space-lg: 24px;
+$space-xl: 32px;
+$space-xxl: 48px;
+
+// Font
+$font-family-primary: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+  'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+$font-family-mono: 'Consolas', 'Monaco', 'Courier New', monospace;
+
+$font-size-xs: 12px;
+$font-size-sm: 14px;
+$font-size-base: 16px;
+$font-size-lg: 18px;
+$font-size-xl: 24px;
+$font-size-2xl: 32px;
+
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// Line height
+$line-height-tight: 1.2;
+$line-height-normal: 1.5;
+$line-height-relaxed: 1.75;
+
+// Border
+$border-radius-sm: 4px;
+$border-radius-md: 8px;
+$border-radius-lg: 12px;
+
+// Breakpoints
+$breakpoint-xs: 320px;
+$breakpoint-sm: 641px;
+$breakpoint-md: 1024px;
+$breakpoint-lg: 1281px;
+
+// Shadows
+$shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+$shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+$shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+$shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+
+// Transition
+$transition-fast: 150ms ease-in-out;
+$transition-base: 300ms ease-in-out;
+$transition-slow: 500ms ease-in-out;
+
+// Gradients
+$gradient-primary: linear-gradient(135deg, $color-primary-red 0%, $color-primary-dark 100%);
+$gradient-secondary: linear-gradient(135deg, $color-secondary-gray 0%, $color-primary-dark 100%);

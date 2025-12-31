@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+
+  @include media-sm {
+    font-size: 16px;
+  }
+}
+
+body {
+  font-family: $font-family-primary;
+  font-size: $font-size-base;
+  line-height: $line-height-normal;
+  color: $color-text-dark;
+  background-color: $color-light-gray;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: $font-weight-bold;
+  line-height: $line-height-tight;
+}
+
+h1 {
+  font-size: $font-size-2xl;
+}
+
+h2 {
+  font-size: $font-size-xl;
+}
+
+h3 {
+  font-size: $font-size-lg;
+}
+
+p {
+  margin-bottom: $space-md;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+a {
+  color: $color-primary-red;
+  text-decoration: none;
+  transition: color $transition-base;
+
+  &:hover {
+    color: darken($color-primary-red, 10%);
+    text-decoration: underline;
+  }
+}
+
+button {
+  @include button-reset;
+}
+
+input,
+textarea,
+select {
+  font-family: $font-family-primary;
+  font-size: $font-size-base;
+}
+
+code {
+  font-family: $font-family-mono;
+  background-color: darken($color-light-gray, 5%);
+  padding: 2px 6px;
+  border-radius: $border-radius-sm;
+}
+
+pre {
+  background-color: darken($color-light-gray, 5%);
+  padding: $space-md;
+  border-radius: $border-radius-md;
+  overflow-x: auto;
+
+  code {
+    background-color: transparent;
+    padding: 0;
+  }
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th,
+td {
+  padding: $space-md;
+  text-align: left;
+  border-bottom: 1px solid $color-border-gray;
+}
+
+th {
+  font-weight: $font-weight-semibold;
+  background-color: darken($color-light-gray, 5%);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: $color-light-gray;
+}
+
+::-webkit-scrollbar-thumb {
+  background: $color-secondary-gray;
+  border-radius: $border-radius-md;
+
+  &:hover {
+    background: darken($color-secondary-gray, 10%);
+  }
+}
